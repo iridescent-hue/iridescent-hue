@@ -15,10 +15,10 @@ Here are some ideas to get you started:
 
 # Hi there 👋
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=iridescent_hue&show_icons=true&theme=tokyonight)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
 
-![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com?user=iridescent_hue&theme=tokyonight)
 
-![Heatmap](https://ghchart.rshah.org/YOUR_USERNAME)
+![GitHub Contribution Graph](https://ghchart.rshah.org/iridescent_hue)
