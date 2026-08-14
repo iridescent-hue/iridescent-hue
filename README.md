@@ -4,10 +4,8 @@ Self-taught developer building modern web applications and useful software. Work
 - 👯 I’m looking to collaborate on open-source projects and creative software ideas  
 - 🌱 I’m currently learning TypeScript, Docker, APIs, and cloud technologies  
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedidn) 
 <!--
+## 🌐 Socials:
 Blog
 Portfolio site
 Dev.to
